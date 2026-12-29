@@ -53,6 +53,18 @@ export const getGradingSummary = createAsyncThunk(
     }
   },
 );
+//FREEZING
+export const getFreezingSummary = createAsyncThunk(
+  "batch/getFreezingSummary",
+  async (_, { rejectWithValue }) => {
+    try {
+      const { data } = await BatchService.get("batches/freezing-summary");
+      return data;
+    } catch (error) {
+      return rejectWithValue(handleApiError(error));
+    }
+  },
+);
 
 const initialState = {
   summary: null,
@@ -79,6 +91,12 @@ const initialState = {
   gradingRecent: [],
   gradingLoading: false,
   gradingError: null,
+  freezingSummary: null,
+  freezingPendingArea: [],
+  freezingSlips: [],
+  freezingRecent: [],
+  freezingLoading: false,
+  freezingError: null,
 };
 
 const BatchSlice = createSlice({
@@ -169,6 +187,24 @@ const BatchSlice = createSlice({
       .addCase(getGradingSummary.rejected, (state, action) => {
         state.gradingLoading = false;
         state.gradingError = action.payload || "Failed to load grading summary";
+      })
+      //FREEZING
+      .addCase(getFreezingSummary.pending, (state) => {
+        state.freezingLoading = true;
+        state.freezingError = null;
+      })
+      .addCase(getFreezingSummary.fulfilled, (state, action) => {
+        state.freezingLoading = false;
+        state.freezingSummary = action.payload?.summary || null;
+        state.freezingPendingArea = action.payload?.pendingArea || [];
+        state.freezingSlips = action.payload?.slips || [];
+        state.freezingRecent = action.payload?.recent || [];
+        state.freezingError = null;
+      })
+      .addCase(getFreezingSummary.rejected, (state, action) => {
+        state.freezingLoading = false;
+        state.freezingError =
+          action.payload || "Failed to load freezing summary";
       });
   },
 });
