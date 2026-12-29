@@ -1,0 +1,39 @@
+.labour-management-1:not(#_#_) {
+  padding: 0;
+}
+
+.labour-management-2:not(#_#_) {
+  color: var(--teal);
+}
+
+.labour-management-3:not(#_#_) {
+  margin-bottom: 12px;
+}
+
+.labour-management-4:not(#_#_) {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.labour-management-5:not(#_#_) {
+  width: 82%;
+  background: var(--teal);
+}
+
+.labour-management-6:not(#_#_) {
+  width: 76%;
+  background: var(--seafoam);
+}
+
+.labour-management-7:not(#_#_) {
+  width: 70%;
+  background: var(--mist);
+}
+
+.labour-management-8:not(#_#_) {
+  font-size: 12px;
+  color: var(--mist);
+  text-align: center;
+}

@@ -1,0 +1,55 @@
+.purchase-1:not(#_#_) {
+  font-weight: 400;
+  color: var(--mist);
+}
+
+.purchase-2:not(#_#_) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.purchase-3:not(#_#_) {
+  font-size: 12px;
+  color: var(--mist);
+}
+
+.purchase-4:not(#_#_) {
+  color: var(--text);
+}
+
+.purchase-5:not(#_#_) {
+  padding: 0;
+}
+
+.purchase-6:not(#_#_) {
+  color: var(--mist);
+}
+
+.purchase-7:not(#_#_) {
+  display: flex;
+  gap: 8px;
+}
+
+.purchase-8:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(165px,1fr));
+  gap: 10px;
+}
+
+.purchase-9:not(#_#_) {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.purchase-10:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.purchase-11:not(#_#_) {
+  padding: 0 0 12px;
+  font-size: 12px;
+}

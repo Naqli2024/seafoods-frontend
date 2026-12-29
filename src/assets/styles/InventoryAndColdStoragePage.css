@@ -1,0 +1,34 @@
+.inventory-and-cold-storage-1:not(#_#_) {
+  padding: 0;
+}
+
+.inventory-and-cold-storage-2:not(#_#_) {
+  margin-bottom: 12px;
+}
+
+.inventory-and-cold-storage-3:not(#_#_) {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.inventory-and-cold-storage-4:not(#_#_) {
+  width: 85%;
+  background: var(--teal);
+}
+
+.inventory-and-cold-storage-5:not(#_#_) {
+  width: 55%;
+  background: var(--seafoam);
+}
+
+.inventory-and-cold-storage-6:not(#_#_) {
+  width: 78%;
+  background: var(--gold);
+}
+
+.inventory-and-cold-storage-7:not(#_#_) {
+  width: 62%;
+  background: var(--seafoam);
+}

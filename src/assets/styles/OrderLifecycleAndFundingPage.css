@@ -1,0 +1,33 @@
+.lc-s{flex:1;min-width:96px;border-radius:10px;padding:9px 6px;text-align:center;font-size:11px;font-weight:600;border:1px solid var(--border);background:var(--salt);color:var(--mist)}
+
+.lc-s.d2{background:rgba(34,197,94,.15);color:#15803d;border-color:rgba(34,197,94,.4)}
+
+.lc-s.d1{background:rgba(255,179,71,.18);color:#b45309;border-color:rgba(255,179,71,.5)}
+
+.order-lifecycle-and-funding-1:not(#_#_) {
+  font-weight: 400;
+  color: var(--mist);
+}
+
+.order-lifecycle-and-funding-2:not(#_#_) {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.order-lifecycle-and-funding-3:not(#_#_) {
+  color: var(--teal);
+}
+
+.order-lifecycle-and-funding-4:not(#_#_) {
+  margin-top: 10px;
+}
+
+.order-lifecycle-and-funding-5:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.order-lifecycle-and-funding-6:not(#_#_) {
+  padding: 0;
+}

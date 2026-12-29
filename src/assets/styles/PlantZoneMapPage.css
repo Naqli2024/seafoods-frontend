@@ -1,0 +1,27 @@
+.plant-zone-map-1:not(#_#_) {
+  font-size: 9px;
+  color: var(--mist);
+  margin-top: 3px;
+}
+
+.plant-zone-map-2:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.plant-zone-map-3:not(#_#_) {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.plant-zone-map-4:not(#_#_) {
+  padding: 3px 6px;
+}
+
+.plant-zone-map-5:not(#_#_) {
+  padding: 0;
+}
+
+.plant-zone-map-6:not(#_#_) {
+  color: var(--mist);
+}

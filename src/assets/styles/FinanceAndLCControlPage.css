@@ -1,0 +1,11 @@
+.finance-and-lc-control-1:not(#_#_) {
+  padding: 0;
+}
+
+.finance-and-lc-control-2:not(#_#_) {
+  color: var(--coral);
+}
+
+.finance-and-lc-control-3:not(#_#_) {
+  color: var(--teal);
+}

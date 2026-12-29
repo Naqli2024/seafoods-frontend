@@ -1,0 +1,46 @@
+.pre-processing-area-1:not(#_#_) {
+  font-weight: 400;
+  color: var(--mist);
+}
+
+.pre-processing-area-2:not(#_#_) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.pre-processing-area-3:not(#_#_) {
+  font-size: 12px;
+  color: var(--mist);
+}
+
+.pre-processing-area-4:not(#_#_) {
+  color: var(--text);
+}
+
+.pre-processing-area-5:not(#_#_) {
+  padding: 0;
+}
+
+.pre-processing-area-6:not(#_#_) {
+  display: flex;
+  gap: 8px;
+}
+
+.pre-processing-area-7:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(165px,1fr));
+  gap: 10px;
+}
+
+.pre-processing-area-8:not(#_#_) {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.pre-processing-area-5 table tbody td[colspan] {
+  text-align: center !important;
+  vertical-align: middle;
+  padding: 20px;
+}

@@ -1,0 +1,15 @@
+.pl-neg { color: var(--coral); }
+
+.pl-pos { color: var(--teal); }
+
+.live-p-and-l-1:not(#_#_) {
+  color: var(--teal);
+}
+
+.live-p-and-l-2:not(#_#_) {
+  font-size: 16px;
+}
+
+.live-p-and-l-3:not(#_#_) {
+  padding: 0;
+}

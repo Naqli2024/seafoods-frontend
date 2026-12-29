@@ -1,0 +1,72 @@
+.plant-floors-departments-and-slips-1:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(285px,1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.plant-floors-departments-and-slips-2:not(#_#_) {
+  margin: 0;
+}
+
+.plant-floors-departments-and-slips-3:not(#_#_) {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.plant-floors-departments-and-slips-4:not(#_#_) {
+  font-size: 10px;
+  font-family: 'IBM Plex Mono',monospace;
+  color: var(--mist);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.plant-floors-departments-and-slips-5:not(#_#_) {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 2px 0;
+}
+
+.plant-floors-departments-and-slips-6:not(#_#_) {
+  font-size: 11px;
+  color: var(--mist);
+}
+
+.plant-floors-departments-and-slips-7:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.plant-floors-departments-and-slips-8:not(#_#_) {
+  color: var(--teal);
+}
+
+.plant-floors-departments-and-slips-9:not(#_#_) {
+  color: var(--coral);
+}
+
+.plant-floors-departments-and-slips-10:not(#_#_) {
+  min-width: 110px;
+}
+
+.plant-floors-departments-and-slips-11:not(#_#_) {
+  width: 24.594594594594597%;
+  background: var(--teal);
+}
+
+.plant-floors-departments-and-slips-12:not(#_#_) {
+  font-size: 10px;
+}
+
+.plant-floors-departments-and-slips-13:not(#_#_) {
+  width: 0%;
+  background: var(--teal);
+}
+
+.plant-floors-departments-and-slips-14:not(#_#_) {
+  padding: 0;
+}

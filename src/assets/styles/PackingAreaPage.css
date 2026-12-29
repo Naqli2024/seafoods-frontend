@@ -1,0 +1,45 @@
+.packing-area-1:not(#_#_) {
+  font-weight: 400;
+  color: var(--mist);
+}
+
+.packing-area-2:not(#_#_) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.packing-area-3:not(#_#_) {
+  font-size: 12px;
+  color: var(--mist);
+}
+
+.packing-area-4:not(#_#_) {
+  color: var(--text);
+}
+
+.packing-area-5:not(#_#_) {
+  padding: 0;
+}
+
+.packing-area-6:not(#_#_) {
+  color: var(--mist);
+}
+
+.packing-area-7:not(#_#_) {
+  display: flex;
+  gap: 8px;
+}
+
+.packing-area-8:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(165px,1fr));
+  gap: 10px;
+}
+
+.packing-area-9:not(#_#_) {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}

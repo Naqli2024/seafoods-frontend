@@ -1,0 +1,41 @@
+.warehouse-1:not(#_#_) {
+  font-weight: 400;
+  color: var(--mist);
+}
+
+.warehouse-2:not(#_#_) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.warehouse-3:not(#_#_) {
+  font-size: 12px;
+  color: var(--mist);
+}
+
+.warehouse-4:not(#_#_) {
+  color: var(--text);
+}
+
+.warehouse-5:not(#_#_) {
+  padding: 0;
+}
+
+.warehouse-6:not(#_#_) {
+  display: flex;
+  gap: 8px;
+}
+
+.warehouse-7:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(165px,1fr));
+  gap: 10px;
+}
+
+.warehouse-8:not(#_#_) {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+}

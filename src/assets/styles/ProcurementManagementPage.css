@@ -1,0 +1,15 @@
+.procurement-management-1:not(#_#_) {
+  padding: 0;
+}
+
+.procurement-management-2:not(#_#_) {
+  font-weight: 700;
+}
+
+.procurement-management-3:not(#_#_) {
+  color: var(--teal);
+}
+
+.procurement-management-4:not(#_#_) {
+  color: var(--coral);
+}

@@ -1,0 +1,12 @@
+.cert-card {
+    background: var(--salt);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+.cert-name { font-weight: 600; font-size: 12px; }
+
+.cert-date { font-size: 11px; color: var(--mist); font-family: 'IBM Plex Mono', monospace; }

@@ -1,0 +1,272 @@
+.cold-storage-management-1:not(#_#_) {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.cold-storage-management-2:not(#_#_) {
+  margin: 0;
+  border-top: 3px solid #22c55e;
+}
+
+.cold-storage-management-3:not(#_#_) {
+  padding: 14px;
+}
+
+.cold-storage-management-4:not(#_#_) {
+  font-size: 11px;
+  font-family: 'IBM Plex Mono',monospace;
+  color: var(--mist);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 6px;
+}
+
+.cold-storage-management-5:not(#_#_) {
+  font-size: 28px;
+  font-family: 'Fraunces',serif;
+  font-weight: 700;
+  color: var(--ocean);
+}
+
+.cold-storage-management-6:not(#_#_) {
+  font-size: 11px;
+  color: #22c55e;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.cold-storage-management-7:not(#_#_) {
+  margin: 10px 0;
+}
+
+.cold-storage-management-8:not(#_#_) {
+  margin-top: 10px;
+}
+
+.cold-storage-management-9:not(#_#_) {
+  font-size: 10px;
+  color: var(--mist);
+  margin-bottom: 4px;
+}
+
+.cold-storage-management-10:not(#_#_) {
+  width: 85%;
+  background: var(--teal);
+}
+
+.cold-storage-management-11:not(#_#_) {
+  width: 55%;
+  background: var(--seafoam);
+}
+
+.cold-storage-management-12:not(#_#_) {
+  margin: 0;
+  border-top: 3px solid var(--coral);
+}
+
+.cold-storage-management-13:not(#_#_) {
+  font-size: 28px;
+  font-family: 'Fraunces',serif;
+  font-weight: 700;
+  color: var(--coral);
+}
+
+.cold-storage-management-14:not(#_#_) {
+  font-size: 11px;
+  color: var(--coral);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.cold-storage-management-15:not(#_#_) {
+  width: 78%;
+  background: var(--gold);
+}
+
+.cold-storage-management-16:not(#_#_) {
+  width: 62%;
+  background: var(--seafoam);
+}
+
+.cold-storage-management-17:not(#_#_) {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 80px;
+  margin-bottom: 8px;
+}
+
+.cold-storage-management-18:not(#_#_) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.cold-storage-management-19:not(#_#_) {
+  width: 100%;
+  height: 65px;
+  background: var(--teal);
+  border-radius: 3px 3px 0 0;
+  opacity: .8;
+}
+
+.cold-storage-management-20:not(#_#_) {
+  font-size: 8px;
+  color: var(--mist);
+  font-family: 'IBM Plex Mono',monospace;
+}
+
+.cold-storage-management-21:not(#_#_) {
+  width: 100%;
+  height: 64px;
+  background: var(--teal);
+  border-radius: 3px 3px 0 0;
+  opacity: .8;
+}
+
+.cold-storage-management-22:not(#_#_) {
+  width: 100%;
+  height: 40px;
+  background: var(--coral);
+  border-radius: 3px 3px 0 0;
+  opacity: .9;
+}
+
+.cold-storage-management-23:not(#_#_) {
+  font-size: 8px;
+  color: var(--coral);
+  font-family: 'IBM Plex Mono',monospace;
+}
+
+.cold-storage-management-24:not(#_#_) {
+  width: 100%;
+  height: 38px;
+  background: var(--coral);
+  border-radius: 3px 3px 0 0;
+  opacity: .9;
+}
+
+.cold-storage-management-25:not(#_#_) {
+  width: 100%;
+  height: 42px;
+  background: var(--coral);
+  border-radius: 3px 3px 0 0;
+  opacity: .9;
+}
+
+.cold-storage-management-26:not(#_#_) {
+  width: 100%;
+  height: 44px;
+  background: var(--gold);
+  border-radius: 3px 3px 0 0;
+  opacity: .85;
+}
+
+.cold-storage-management-27:not(#_#_) {
+  width: 100%;
+  height: 46px;
+  background: var(--gold);
+  border-radius: 3px 3px 0 0;
+  opacity: .85;
+}
+
+.cold-storage-management-28:not(#_#_) {
+  font-size: 11px;
+  color: var(--mist);
+  display: flex;
+  gap: 14px;
+}
+
+.cold-storage-management-29:not(#_#_) {
+  color: var(--teal);
+}
+
+.cold-storage-management-30:not(#_#_) {
+  color: var(--coral);
+}
+
+.cold-storage-management-31:not(#_#_) {
+  color: var(--gold);
+}
+
+.cold-storage-management-32:not(#_#_) {
+  padding: 0;
+}
+
+.cold-storage-management-33:not(#_#_) {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+  height: 90px;
+  margin-bottom: 10px;
+}
+
+.cold-storage-management-34:not(#_#_) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.cold-storage-management-35:not(#_#_) {
+  font-size: 11px;
+  font-family: 'IBM Plex Mono',monospace;
+  font-weight: 600;
+  color: var(--teal);
+}
+
+.cold-storage-management-36:not(#_#_) {
+  width: 100%;
+  height: 65px;
+  background: linear-gradient(to top,var(--teal),var(--seafoam));
+  border-radius: 4px 4px 0 0;
+}
+
+.cold-storage-management-37:not(#_#_) {
+  font-size: 11px;
+  color: var(--mist);
+}
+
+.cold-storage-management-38:not(#_#_) {
+  width: 100%;
+  height: 52px;
+  background: linear-gradient(to top,var(--teal),var(--seafoam));
+  border-radius: 4px 4px 0 0;
+}
+
+.cold-storage-management-39:not(#_#_) {
+  font-size: 11px;
+  font-family: 'IBM Plex Mono',monospace;
+  font-weight: 600;
+  color: var(--coral);
+}
+
+.cold-storage-management-40:not(#_#_) {
+  width: 100%;
+  height: 76px;
+  background: linear-gradient(to top,var(--coral),var(--gold));
+  border-radius: 4px 4px 0 0;
+}
+
+.cold-storage-management-41:not(#_#_) {
+  font-size: 11px;
+  color: var(--coral);
+}
+
+.cold-storage-management-42:not(#_#_) {
+  width: 100%;
+  height: 55px;
+  background: linear-gradient(to top,var(--teal),var(--seafoam));
+  border-radius: 4px 4px 0 0;
+}
+
+.cold-storage-management-43:not(#_#_) {
+  font-size: 11px;
+  color: var(--mist);
+  text-align: center;
+}

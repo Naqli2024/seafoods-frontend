@@ -1,0 +1,16 @@
+.batch-flow-and-stores-1:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.batch-flow-and-stores-2:not(#_#_) {
+  padding: 0;
+}
+
+.batch-flow-and-stores-3:not(#_#_) {
+  font-weight: 600;
+}
+
+.batch-flow-and-stores-4:not(#_#_) {
+  font-weight: 700;
+}

@@ -1,0 +1,146 @@
+.vendor-management-1:not(#_#_) {
+  display: flex;
+  gap: 8px;
+}
+
+.vendor-management-2:not(#_#_) {
+  padding: 0;
+  overflow-x: auto;
+}
+
+.vendor-management-3:not(#_#_) {
+  font-weight: 600;
+}
+
+/* .vendor-management-4:not(#_#_) {
+  background: ;
+} */
+
+.vendor-management-5:not(#_#_) {
+  width: 80px;
+  padding: 4px 6px;
+}
+
+.vendor-management-6:not(#_#_) {
+  background: rgba(34,197,94,.2);
+}
+
+.vendor-management-7:not(#_#_) {
+  background: rgba(255,179,71,.22);
+}
+
+.vendor-management-8:not(#_#_) {
+  background: var(--salt);
+}
+
+.vendor-management-9:not(#_#_) {
+  font-weight: 700;
+}
+
+.vendor-management-10:not(#_#_) {
+  padding: 8px 14px;
+  font-size: 11px;
+  color: var(--mist);
+}
+
+.vendor-management-11:not(#_#_) {
+  padding: 0;
+}
+
+.vendor-management-12:not(#_#_) {
+  padding: 3px 6px;
+}
+
+.vendor-management-13:not(#_#_) {
+  width: 76px;
+  padding: 4px 6px;
+}
+
+.vendor-management-14:not(#_#_) {
+  color: var(--teal);
+}
+
+.vendor-management-15:not(#_#_) {
+  min-width: 90px;
+}
+
+.vendor-management-16:not(#_#_) {
+  width: 90.63726367298143%;
+  background: var(--teal);
+}
+
+.vendor-management-17:not(#_#_) {
+  width: 85.4724403137051%;
+  background: var(--teal);
+}
+
+.vendor-management-18:not(#_#_) {
+  width: 80.94890566069711%;
+  background: var(--teal);
+}
+
+.vendor-management-19:not(#_#_) {
+  width: 75.96656257861676%;
+  background: var(--teal);
+}
+
+.vendor-management-20:not(#_#_) {
+  color: var(--coral);
+}
+
+.vendor-management-21:not(#_#_) {
+  width: 65.92989430951215%;
+  background: var(--teal);
+}
+
+.vendor-management-22:not(#_#_) {
+  background: var(--salt);
+  font-weight: 700;
+}
+
+.vendor-management-23:not(#_#_) {
+  font-weight: 700;
+  color: var(--coral);
+}
+.progress-wrap {
+  height: 6px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+.progress-wrap {
+  width: 100%;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.4s ease-in-out;
+}
+
+/* Score 85–100 */
+.score-high {
+  background-color: #22c55e;
+}
+
+/* Score 70–84 */
+.score-medium {
+  background-color: #f59e0b;
+}
+
+/* Score below 70 */
+.score-low {
+  background-color: #ef4444;
+}

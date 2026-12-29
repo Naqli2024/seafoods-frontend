@@ -1,0 +1,11 @@
+.export-orders-1:not(#_#_) {
+  padding: 0;
+}
+
+.export-orders-2:not(#_#_) {
+  color: var(--teal);
+}
+
+.export-orders-3:not(#_#_) {
+  color: var(--mist);
+}
