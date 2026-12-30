@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { User, Lock, Eye, EyeOff, LoaderCircle } from "lucide-react";
+import { Fish, User, Lock, Eye, EyeOff, LoaderCircle } from "lucide-react";
 import "../assets/styles/Loginpage.css";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
@@ -54,7 +54,7 @@ export default function Login() {
         <form className="jp-form" onSubmit={handleSubmit} noValidate>
           <div className="jp-logo">
             <span className="jp-logo-mark">
-              {/* <Printer size={22} strokeWidth={2.2} /> */}
+               <Fish size={22} strokeWidth={2.2} /> 
             </span>
             <span className="jp-logo-text">SeaFood</span>
           </div>
